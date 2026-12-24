@@ -1,0 +1,53 @@
+{
+  "products": [],
+  "media": [],
+  "users": [
+    {
+      "id": "adm-6eccb8e6-00dc-404f-92ae-8da2224e7480",
+      "name": "Saif",
+      "email": "samehsaf2@gmail.com",
+      "phone": "",
+      "city": "القاهرة",
+      "address": "",
+      "role": "admin",
+      "passwordHash": "8aaaa2b5a98df618875cd0aa6cb00429b49fbf1e5ed67d401ccf922bebf77651fb6fd692c0dc3148696a86c7c3e297dac7b1ad524ea4834b47a5b53eedfa859e",
+      "passwordSalt": "01dea4362f2c1698d297d621b08d7a22",
+      "createdAt": "2026-12-21T05:46:18.621Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "051af36f3248a1ebbe19b2fd6b6f20f849f43e1df52ee764e36e94148f601fea",
+      "userId": "adm-6eccb8e6-00dc-404f-92ae-8da2224e7480",
+      "deviceId": "3902e909-ad8d-48aa-ad81-200ae21f99fb",
+      "createdAt": "2026-12-21T05:46:18.681Z"
+    }
+  ],
+  "orders": [],
+  "craftRequests": [],
+  "settings": {
+    "whatsappNumber": "",
+    "vodafoneCashNumber": "",
+    "etisalatCashNumber": "",
+    "shippingFee": 55,
+    "freeShippingThreshold": 1200
+  },
+  "adminLock": {
+    "userId": "adm-6eccb8e6-00dc-404f-92ae-8da2224e7480",
+    "deviceId": "3902e909-ad8d-48aa-ad81-200ae21f99fb",
+    "deviceLabel": "01102559236",
+    "transferCodeHash": "c2af3d178a71236b82708e6d72e03c2dfbfa9563165b8e1c558776e3e1a7dd3bd26156438402468fd1c3816d733cf913693ae746c109cd1f937204d9f696e3f8",
+    "transferCodeSalt": "bbce3de1a6eb846dfcb361385d1fbc43",
+    "updatedAt": "2026-12-21T07:55:13.524Z",
+    "authorizedDevices": [
+      {
+        "deviceId": "3902e909-ad8d-48aa-ad81-200ae21f99fb",
+        "deviceLabel": "01102559236",
+        "addedAt": "2026-12-21T07:55:13.524Z",
+        "lastSeenAt": "2026-12-21T07:55:13.524Z"
+      }
+    ]
+  },
+  "orderCounter": 1001,
+  "requestCounter": 201
+}

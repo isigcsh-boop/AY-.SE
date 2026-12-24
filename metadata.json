@@ -1,0 +1,6 @@
+{
+  "name": "AY SE Crochet — متجر الكروشيه والهاند ميد",
+  "description": "متجر إلكتروني عربي لبيع وشراء قطع الكروشيه المصنوعة يدوياً مع رفع وإدارة صور المنتجات من المعرض، طلبات التفصيل الخاص، ومزامنة لحظية بين جميع الأجهزة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
